@@ -352,12 +352,9 @@ const DATA = {
   // Each entry is one date with one or more bullet lines.
   announcements: [
    
-    { date: "Friday, Oct 30, 2026", items: [
-        "5:30 PM - 7:30 PM - Olathe 3rd Trunk or Treat (UPDATED TIME)"
-      ]
-    },
     { date: "Sunday, Nov 1, 2026", items: [
         "4:00 PM - 5:00 PM - Olathe Stake Choir Rehearsal",
+	"5:00 PM - 6:00 PM - Olathe Stake Music Rehearsal",
         "7:00 PM - 8:00 PM - Worldwide Devotional for Young Adults"
       ]
     },
@@ -368,6 +365,7 @@ const DATA = {
     { date: "Sunday, Nov 8, 2026", items: [
         "1:00 PM - 2:00 PM - Rebroadcast: Worldwide Devotional for Young Adults",
         "4:00 PM - 5:00 PM - Olathe Stake Choir Rehearsal",
+        "5:00 PM - 6:00 PM - Olathe Stake Music Rehearsal",
         "5:00 PM - 6:00 PM - Stake Youth Leadership Committee Meeting"
              ]
     },
@@ -376,19 +374,24 @@ const DATA = {
       ]
     },   
     { date: "Saturday, Nov 14, 2026", items: [
-        "Olathe Stake Conference"
+        "Olathe Stake Conference - (Olathe Stake Center)"
       ]
     },
     { date: "Sunday, Nov 15, 2026", items: [
-        "Olathe Stake Conference"
+        "Olathe Stake Conference - (Olathe Stake Center)"
       ]
     },
-{ date: "Friday, Nov 20, 2026", items: [
+    { date: "Friday, Nov 20, 2026", items: [
         "Giving Machine Launch Party"
       ]
     },
-{ date: "Saturday, Nov 21, 2026", items: [
-        "5:00 PM - 10:00 PM - Single Adult 36+ Activity"
+    { date: "Saturday, Nov 21, 2026", items: [
+	"11:00 AM - 12:00 PM - Briggs Spencer Baptism (Olathe Stake Center)",
+        "5:00 PM - 10:00 PM - Single Adult 36+ Activity (Olathe Stake Center)"
+      ]
+    },
+    { date: "Sunday, Nov 29, 2026", items: [
+        "5:30 PM - 8:00 PM - Single Adult Fireside (Olathe Stake Center)"
       ]
     },
   ],
@@ -396,17 +399,15 @@ const DATA = {
   // ---- Today's Program (Sacrament Meeting) -------------------------------
   // Leave value "" to show a blank line. Wrap a title in <em>...</em> for italics.
   program: [
-    { label: "Opening Hymn",                  value: "#103 - <em>Precious Savior, Dear Redeemer</em>" },
-    { label: "Sacrament Hymn",                value: "#179 - <em>Again, Our Dear Redeeming Lord</em>" },
-    { label: "Primary/Youth Speaker",         value: "Erik Lake"     },
-    { label: "Speaker",          	      value: "Yoomi Lee"     },
-    { label: "Speaker",          	      value: "Donald Carey"     },
-    { label: "Closing Hymn",                  value: "#252 - <em>Put Your Shoulder to the Wheel</em>" },
+    { label: "Opening Hymn",                  value: "#138 - <em>Bless Our Fast, We Pray</em>" },
+    { label: "Sacrament Hymn",                value: "#146 - <em>Gently Raise the Sacred Strain</em>" },
+    { label: "Fast & Testimony Meeting",      },
+    { label: "Closing Hymn",                  value: "#66 - <em>Rejoice, The Lord is King</em>" },
   ],
 
   // ---- Recurring (two columns) -------------------------------------------
   recurringLeft: [
-    { label: "Youth Activity", detail: "Tuesday at 6:50pm; YW: Class Activity; YM:   " },
+    { label: "Youth Activity", detail: "Tuesday at 6:50pm; YW: ; YM:   " },
     { label: "Primary Activity", detail: "1st & 3rd Tuesday at 6:50pm — Boys & Girls" },
     { label: "Ward Choir Practice", detail: "Sunday 2:30 PM at the Henrie's" },
     { label: "Adult Religion Class", detail: "Thursday at 10:00 AM; Thursday at 7:00 PM — taught by Kreig and Sherry Smith via Zoom. Email sssmithARC@aol.com to join." }
